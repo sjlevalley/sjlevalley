@@ -1,6 +1,6 @@
 ## Steve LeValley — Senior Software Engineer
 
-I build and operate cloud infrastructure and the applications that run on it. My current work centers on production Kubernetes, Azure OpenShift, Helm, and Argo CD, along with building AI applications. I previously worked extensively with AWS and started my career as a marine engineer.
+I build and operate cloud infrastructure and the applications that run on it. My current work centers on production Kubernetes, Azure OpenShift, Helm, and Argo CD, along with building AI applications. I previously worked extensively with AWS.
 
 **Core tools:** Kubernetes, OpenShift, Terraform, AWS, Azure, Helm, Argo CD, Ansible, GitHub Actions, TypeScript, Python
 
